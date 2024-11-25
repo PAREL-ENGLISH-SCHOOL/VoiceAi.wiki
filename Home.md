@@ -1,6 +1,11 @@
 # Voice AI: the ultimate ai
 Welcome to the Voice Ai wiki!
 
+## Description
+It is a real time chatbot that combines voice, text and vision capabilities to deliver a seamless and interactive user experiences. Designed for versatility, It understands spoken language, processes text with precision, for dynamic applications like virtual assistance, education and many more.
+
+
+
 ## Disclaimer
 This is made for a science exhibition project. There is a lot of room for improvement. It is just made for prototype purpose
 
